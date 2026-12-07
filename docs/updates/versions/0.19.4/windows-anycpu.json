@@ -1,0 +1,20 @@
+{
+  "payload": {
+    "schemaVersion": 1,
+    "channel": "preview",
+    "version": "0.19.4",
+    "publishedAt": "2026-12-05T06:39:48Z",
+    "notes": [
+      "迁移到单文件 Windows AnyCPU 桌面版，支持扫描整合包与本机 mods 文件夹。",
+      "更新分析工作区、依赖网络与进度显示，改善大型整合包的查看体验。",
+      "改进 CurseForge 数据处理和下载权限检查，部分文件可通过官方网页获取。",
+      "已发布的 0.6.0 和 0.6.1 测试版可在下载并校验完成后重启升级。"
+    ],
+    "asset": {
+      "url": "https://github.com/Lingxi-UwU/DAMN/releases/download/v0.19.4/DAMN-0.19.4-Windows-AnyCPU.exe",
+      "size": 4285440,
+      "sha256": "83fe3f8abd374203b8f0322057f2b4be0d3a5a6dea298913038346abb6e13603"
+    }
+  },
+  "signature": "fGXdhGhXD+SNRuD769A05gqRnVJJ/7xmQ3E1KQZmebkyrdl2GCw/H35NR5juoNUSS50oNArvaAMwUS+STL4qCw=="
+}
